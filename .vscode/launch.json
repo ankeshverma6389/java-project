@@ -6,6 +6,76 @@
     "configurations": [
         {
             "type": "java",
+            "name": "FactoryDemo",
+            "request": "launch",
+            "mainClass": "FactoryDemo",
+            "projectName": "JAVA_72d9c41b"
+        },
+        {
+            "type": "java",
+            "name": "clientSocket",
+            "request": "launch",
+            "mainClass": "clientSocket",
+            "projectName": "JAVA_72d9c41b"
+        },
+        {
+            "type": "java",
+            "name": "serverSocket",
+            "request": "launch",
+            "mainClass": "serverSocket",
+            "projectName": "JAVA_72d9c41b"
+        },
+        {
+            "type": "java",
+            "name": "getIpAddress",
+            "request": "launch",
+            "mainClass": "getIpAddress",
+            "projectName": "JAVA_72d9c41b"
+        },
+        {
+            "type": "java",
+            "name": "birds",
+            "request": "launch",
+            "mainClass": "birds",
+            "projectName": "JAVA_72d9c41b"
+        },
+        {
+            "type": "java",
+            "name": "transpose",
+            "request": "launch",
+            "mainClass": "transpose",
+            "projectName": "JAVA_72d9c41b"
+        },
+        {
+            "type": "java",
+            "name": "BinarySearch",
+            "request": "launch",
+            "mainClass": "BinarySearch",
+            "projectName": "JAVA_72d9c41b"
+        },
+        {
+            "type": "java",
+            "name": "binary",
+            "request": "launch",
+            "mainClass": "binary",
+            "projectName": "JAVA_72d9c41b"
+        },
+        {
+            "type": "java",
+            "name": "spy",
+            "request": "launch",
+            "mainClass": "spy",
+            "projectName": "JAVA_72d9c41b"
+        },
+        {
+            "type": "java",
+            "name": "pattern",
+            "request": "launch",
+            "mainClass": "pattern",
+            "projectName": "JAVA_72d9c41b"
+        },
+        {
+            "type": "java",
             "name": "matrix",
             "request": "launch",
             "mainClass": "matrix",
