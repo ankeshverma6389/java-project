@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "javaBean",
+            "request": "launch",
+            "mainClass": "javaBean",
+            "projectName": "JAVA_72d9c41b"
+        },
+        {
+            "type": "java",
             "name": "FactoryDemo",
             "request": "launch",
             "mainClass": "FactoryDemo",
